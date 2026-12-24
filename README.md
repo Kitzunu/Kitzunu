@@ -27,14 +27,14 @@ I focus on WoW Emulation at [AzerothCore](https://github.com/AzerothCore). Join 
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#1299](https://github.com/azerothcore/wiki/issues/1299) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
-2. 🎉 Merged PR [#1306](https://github.com/azerothcore/wiki/pull/1306) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
-3. ℹ️ Assigned PR [#1306](https://github.com/azerothcore/wiki/pull/1306) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
+1. 🚀 Published release [DeathNote 1.5.0](https://github.com/Kitzunu/DeathNote/releases/tag/v1.5.0) in [Kitzunu/DeathNote](https://github.com/Kitzunu/DeathNote)
+2. 🔒 Closed issue [#1299](https://github.com/azerothcore/wiki/issues/1299) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
+3. 🎉 Merged PR [#1306](https://github.com/azerothcore/wiki/pull/1306) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
 4. ℹ️ Assigned PR [#1306](https://github.com/azerothcore/wiki/pull/1306) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
-5. 💪 Opened PR [#1306](https://github.com/azerothcore/wiki/pull/1306) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
-6. ℹ️ Assigned issue [#1299](https://github.com/azerothcore/wiki/issues/1299) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
+5. ℹ️ Assigned PR [#1306](https://github.com/azerothcore/wiki/pull/1306) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
+6. 💪 Opened PR [#1306](https://github.com/azerothcore/wiki/pull/1306) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
 7. ℹ️ Assigned issue [#1299](https://github.com/azerothcore/wiki/issues/1299) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
-8. 🗣 Commented on [#19883](https://github.com/azerothcore/azerothcore-wotlk/issues/19883#issuecomment-7436677520) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-9. 🔒 Closed issue [#19883](https://github.com/azerothcore/azerothcore-wotlk/issues/19883) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-10. 🗣 Commented on [#12063](https://github.com/azerothcore/azerothcore-wotlk/issues/12063#issuecomment-7436664010) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+8. ℹ️ Assigned issue [#1299](https://github.com/azerothcore/wiki/issues/1299) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
+9. 🗣 Commented on [#19883](https://github.com/azerothcore/azerothcore-wotlk/issues/19883#issuecomment-7436677520) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+10. 🔒 Closed issue [#19883](https://github.com/azerothcore/azerothcore-wotlk/issues/19883) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
 <!--END_SECTION:activity-->
