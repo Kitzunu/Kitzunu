@@ -27,14 +27,14 @@ I focus on WoW Emulation at [AzerothCore](https://github.com/AzerothCore). Join 
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [DeathNote 1.5.0](https://github.com/Kitzunu/DeathNote/releases/tag/v1.5.0) in [Kitzunu/DeathNote](https://github.com/Kitzunu/DeathNote)
-2. 🔒 Closed issue [#1299](https://github.com/azerothcore/wiki/issues/1299) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
-3. 🎉 Merged PR [#1306](https://github.com/azerothcore/wiki/pull/1306) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
-4. ℹ️ Assigned PR [#1306](https://github.com/azerothcore/wiki/pull/1306) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
-5. ℹ️ Assigned PR [#1306](https://github.com/azerothcore/wiki/pull/1306) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
-6. 💪 Opened PR [#1306](https://github.com/azerothcore/wiki/pull/1306) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
-7. ℹ️ Assigned issue [#1299](https://github.com/azerothcore/wiki/issues/1299) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
-8. ℹ️ Assigned issue [#1299](https://github.com/azerothcore/wiki/issues/1299) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
-9. 🗣 Commented on [#19883](https://github.com/azerothcore/azerothcore-wotlk/issues/19883#issuecomment-7436677520) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-10. 🔒 Closed issue [#19883](https://github.com/azerothcore/azerothcore-wotlk/issues/19883) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+1. 🎉 Merged PR [#1309](https://github.com/azerothcore/wiki/pull/1309) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
+2. 🔒 Closed issue [#1308](https://github.com/azerothcore/wiki/issues/1308) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
+3. ℹ️ Assigned PR [#1309](https://github.com/azerothcore/wiki/pull/1309) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
+4. ℹ️ Assigned PR [#1309](https://github.com/azerothcore/wiki/pull/1309) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
+5. 💪 Opened PR [#1309](https://github.com/azerothcore/wiki/pull/1309) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
+6. ℹ️ Assigned issue [#1308](https://github.com/azerothcore/wiki/issues/1308) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
+7. ℹ️ Assigned issue [#1308](https://github.com/azerothcore/wiki/issues/1308) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
+8. 🚀 Published release [DeathNote 1.5.0](https://github.com/Kitzunu/DeathNote/releases/tag/v1.5.0) in [Kitzunu/DeathNote](https://github.com/Kitzunu/DeathNote)
+9. 🔒 Closed issue [#1299](https://github.com/azerothcore/wiki/issues/1299) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
+10. 🎉 Merged PR [#1306](https://github.com/azerothcore/wiki/pull/1306) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
 <!--END_SECTION:activity-->
