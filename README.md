@@ -27,14 +27,14 @@ I focus on WoW Emulation at [AzerothCore](https://github.com/AzerothCore). Join 
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#29485](https://github.com/azerothcore/azerothcore-wotlk/pull/29485#issuecomment-8136777179) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-2. 💪 Opened PR [#29485](https://github.com/azerothcore/azerothcore-wotlk/pull/29485) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-3. 🗣 Commented on [#29476](https://github.com/azerothcore/azerothcore-wotlk/pull/29476#issuecomment-8134170433) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-4. 💪 Opened PR [#29476](https://github.com/azerothcore/azerothcore-wotlk/pull/29476) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-5. 🔒 Closed issue [#16102](https://github.com/azerothcore/azerothcore-wotlk/issues/16102) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-6. 🗣 Commented on [#16102](https://github.com/azerothcore/azerothcore-wotlk/issues/16102#issuecomment-8132046822) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-7. 🗣 Commented on [#29411](https://github.com/azerothcore/azerothcore-wotlk/pull/29411#issuecomment-8131787081) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-8. 💪 Opened PR [#15](https://github.com/azerothcore/mod-pvp-quests/pull/15) in [azerothcore/mod-pvp-quests](https://github.com/azerothcore/mod-pvp-quests)
-9. 🗣 Commented on [#29411](https://github.com/azerothcore/azerothcore-wotlk/pull/29411#issuecomment-8114479701) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-10. 💪 Opened PR [#29411](https://github.com/azerothcore/azerothcore-wotlk/pull/29411) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+1. 💪 Opened PR [#14](https://github.com/azerothcore/mod-who-logged/pull/14) in [azerothcore/mod-who-logged](https://github.com/azerothcore/mod-who-logged)
+2. 💪 Opened PR [#64](https://github.com/azerothcore/mod-npc-talent-template/pull/64) in [azerothcore/mod-npc-talent-template](https://github.com/azerothcore/mod-npc-talent-template)
+3. 💪 Opened PR [#42](https://github.com/azerothcore/mod-premium/pull/42) in [azerothcore/mod-premium](https://github.com/azerothcore/mod-premium)
+4. 💪 Opened PR [#249](https://github.com/azerothcore/mod-transmog/pull/249) in [azerothcore/mod-transmog](https://github.com/azerothcore/mod-transmog)
+5. 💪 Opened PR [#519](https://github.com/azerothcore/mod-progression-system/pull/519) in [azerothcore/mod-progression-system](https://github.com/azerothcore/mod-progression-system)
+6. 💪 Opened PR [#11](https://github.com/azerothcore/mod-breaking-news-override/pull/11) in [azerothcore/mod-breaking-news-override](https://github.com/azerothcore/mod-breaking-news-override)
+7. 💪 Opened PR [#21](https://github.com/azerothcore/mod-chat-transmitter/pull/21) in [azerothcore/mod-chat-transmitter](https://github.com/azerothcore/mod-chat-transmitter)
+8. 💪 Opened PR [#43](https://github.com/azerothcore/mod-npc-free-professions/pull/43) in [azerothcore/mod-npc-free-professions](https://github.com/azerothcore/mod-npc-free-professions)
+9. 💪 Opened PR [#43](https://github.com/azerothcore/mod-duel-reset/pull/43) in [azerothcore/mod-duel-reset](https://github.com/azerothcore/mod-duel-reset)
+10. 💪 Opened PR [#15](https://github.com/azerothcore/mod-auto-revive/pull/15) in [azerothcore/mod-auto-revive](https://github.com/azerothcore/mod-auto-revive)
 <!--END_SECTION:activity-->
