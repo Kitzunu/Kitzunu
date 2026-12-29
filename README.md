@@ -27,14 +27,14 @@ I focus on WoW Emulation at [AzerothCore](https://github.com/AzerothCore). Join 
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#14](https://github.com/azerothcore/mod-who-logged/pull/14) in [azerothcore/mod-who-logged](https://github.com/azerothcore/mod-who-logged)
-2. 💪 Opened PR [#64](https://github.com/azerothcore/mod-npc-talent-template/pull/64) in [azerothcore/mod-npc-talent-template](https://github.com/azerothcore/mod-npc-talent-template)
-3. 💪 Opened PR [#42](https://github.com/azerothcore/mod-premium/pull/42) in [azerothcore/mod-premium](https://github.com/azerothcore/mod-premium)
-4. 💪 Opened PR [#249](https://github.com/azerothcore/mod-transmog/pull/249) in [azerothcore/mod-transmog](https://github.com/azerothcore/mod-transmog)
-5. 💪 Opened PR [#519](https://github.com/azerothcore/mod-progression-system/pull/519) in [azerothcore/mod-progression-system](https://github.com/azerothcore/mod-progression-system)
-6. 💪 Opened PR [#11](https://github.com/azerothcore/mod-breaking-news-override/pull/11) in [azerothcore/mod-breaking-news-override](https://github.com/azerothcore/mod-breaking-news-override)
-7. 💪 Opened PR [#21](https://github.com/azerothcore/mod-chat-transmitter/pull/21) in [azerothcore/mod-chat-transmitter](https://github.com/azerothcore/mod-chat-transmitter)
-8. 💪 Opened PR [#43](https://github.com/azerothcore/mod-npc-free-professions/pull/43) in [azerothcore/mod-npc-free-professions](https://github.com/azerothcore/mod-npc-free-professions)
-9. 💪 Opened PR [#43](https://github.com/azerothcore/mod-duel-reset/pull/43) in [azerothcore/mod-duel-reset](https://github.com/azerothcore/mod-duel-reset)
-10. 💪 Opened PR [#15](https://github.com/azerothcore/mod-auto-revive/pull/15) in [azerothcore/mod-auto-revive](https://github.com/azerothcore/mod-auto-revive)
+1. 🎉 Merged PR [#231](https://github.com/azerothcore/mod-autobalance/pull/231) in [azerothcore/mod-autobalance](https://github.com/azerothcore/mod-autobalance)
+2. 🎉 Merged PR [#414](https://github.com/azerothcore/mod-ale/pull/414) in [azerothcore/mod-ale](https://github.com/azerothcore/mod-ale)
+3. 🎉 Merged PR [#14](https://github.com/azerothcore/mod-who-logged/pull/14) in [azerothcore/mod-who-logged](https://github.com/azerothcore/mod-who-logged)
+4. 🎉 Merged PR [#249](https://github.com/azerothcore/mod-transmog/pull/249) in [azerothcore/mod-transmog](https://github.com/azerothcore/mod-transmog)
+5. 🎉 Merged PR [#519](https://github.com/azerothcore/mod-progression-system/pull/519) in [azerothcore/mod-progression-system](https://github.com/azerothcore/mod-progression-system)
+6. 🎉 Merged PR [#42](https://github.com/azerothcore/mod-premium/pull/42) in [azerothcore/mod-premium](https://github.com/azerothcore/mod-premium)
+7. 🎉 Merged PR [#64](https://github.com/azerothcore/mod-npc-talent-template/pull/64) in [azerothcore/mod-npc-talent-template](https://github.com/azerothcore/mod-npc-talent-template)
+8. 🎉 Merged PR [#43](https://github.com/azerothcore/mod-npc-free-professions/pull/43) in [azerothcore/mod-npc-free-professions](https://github.com/azerothcore/mod-npc-free-professions)
+9. 🎉 Merged PR [#43](https://github.com/azerothcore/mod-duel-reset/pull/43) in [azerothcore/mod-duel-reset](https://github.com/azerothcore/mod-duel-reset)
+10. 🎉 Merged PR [#11](https://github.com/azerothcore/mod-breaking-news-override/pull/11) in [azerothcore/mod-breaking-news-override](https://github.com/azerothcore/mod-breaking-news-override)
 <!--END_SECTION:activity-->
