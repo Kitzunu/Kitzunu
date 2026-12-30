@@ -27,14 +27,14 @@ I focus on WoW Emulation at [AzerothCore](https://github.com/AzerothCore). Join 
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#153](https://github.com/azerothcore/mod-anticheat/pull/153) in [azerothcore/mod-anticheat](https://github.com/azerothcore/mod-anticheat)
-2. 🗣 Commented on [#29658](https://github.com/azerothcore/azerothcore-wotlk/pull/29658#issuecomment-8224438767) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-3. 💪 Opened PR [#29658](https://github.com/azerothcore/azerothcore-wotlk/pull/29658) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-4. 🎉 Merged PR [#191](https://github.com/azerothcore/mod-cfbg/pull/191) in [azerothcore/mod-cfbg](https://github.com/azerothcore/mod-cfbg)
-5. 🎉 Merged PR [#416](https://github.com/azerothcore/mod-ale/pull/416) in [azerothcore/mod-ale](https://github.com/azerothcore/mod-ale)
-6. 🎉 Merged PR [#13](https://github.com/azerothcore/mod-quick-teleport/pull/13) in [azerothcore/mod-quick-teleport](https://github.com/azerothcore/mod-quick-teleport)
-7. 🎉 Merged PR [#14](https://github.com/azerothcore/mod-mall-teleport/pull/14) in [azerothcore/mod-mall-teleport](https://github.com/azerothcore/mod-mall-teleport)
-8. 🎉 Merged PR [#12](https://github.com/azerothcore/mod-system-vip/pull/12) in [azerothcore/mod-system-vip](https://github.com/azerothcore/mod-system-vip)
-9. 🎉 Merged PR [#44](https://github.com/azerothcore/mod-arena-replay/pull/44) in [azerothcore/mod-arena-replay](https://github.com/azerothcore/mod-arena-replay)
-10. 🎉 Merged PR [#204](https://github.com/azerothcore/mod-ptr-template/pull/204) in [azerothcore/mod-ptr-template](https://github.com/azerothcore/mod-ptr-template)
+1. 💪 Opened PR [#86](https://github.com/azerothcore/mod-zone-difficulty/pull/86) in [azerothcore/mod-zone-difficulty](https://github.com/azerothcore/mod-zone-difficulty)
+2. 💪 Opened PR [#9](https://github.com/azerothcore/mod-top-arena/pull/9) in [azerothcore/mod-top-arena](https://github.com/azerothcore/mod-top-arena)
+3. 💪 Opened PR [#36](https://github.com/azerothcore/mod-reward-shop/pull/36) in [azerothcore/mod-reward-shop](https://github.com/azerothcore/mod-reward-shop)
+4. 💪 Opened PR [#71](https://github.com/azerothcore/mod-solocraft/pull/71) in [azerothcore/mod-solocraft](https://github.com/azerothcore/mod-solocraft)
+5. 💪 Opened PR [#33](https://github.com/azerothcore/mod-reward-played-time/pull/33) in [azerothcore/mod-reward-played-time](https://github.com/azerothcore/mod-reward-played-time)
+6. 💪 Opened PR [#4](https://github.com/azerothcore/mod-resurrection-scroll/pull/4) in [azerothcore/mod-resurrection-scroll](https://github.com/azerothcore/mod-resurrection-scroll)
+7. 💪 Opened PR [#38](https://github.com/azerothcore/mod-random-enchants/pull/38) in [azerothcore/mod-random-enchants](https://github.com/azerothcore/mod-random-enchants)
+8. 💪 Opened PR [#14](https://github.com/azerothcore/mod-quick-teleport/pull/14) in [azerothcore/mod-quick-teleport](https://github.com/azerothcore/mod-quick-teleport)
+9. 💪 Opened PR [#43](https://github.com/azerothcore/mod-premium/pull/43) in [azerothcore/mod-premium](https://github.com/azerothcore/mod-premium)
+10. 💪 Opened PR [#6](https://github.com/azerothcore/mod-pvpstats-announcer/pull/6) in [azerothcore/mod-pvpstats-announcer](https://github.com/azerothcore/mod-pvpstats-announcer)
 <!--END_SECTION:activity-->
