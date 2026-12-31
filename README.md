@@ -27,14 +27,14 @@ I focus on WoW Emulation at [AzerothCore](https://github.com/AzerothCore). Join 
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#29697](https://github.com/azerothcore/azerothcore-wotlk/pull/29697) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-2. 🎉 Merged PR [#29713](https://github.com/azerothcore/azerothcore-wotlk/pull/29713) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-3. 🎉 Merged PR [#29706](https://github.com/azerothcore/azerothcore-wotlk/pull/29706) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-4. 🎉 Merged PR [#13](https://github.com/azerothcore/mod-system-vip/pull/13) in [azerothcore/mod-system-vip](https://github.com/azerothcore/mod-system-vip)
-5. 🎉 Merged PR [#29485](https://github.com/azerothcore/azerothcore-wotlk/pull/29485) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-6. 🎉 Merged PR [#155](https://github.com/azerothcore/mod-anticheat/pull/155) in [azerothcore/mod-anticheat](https://github.com/azerothcore/mod-anticheat)
-7. 🎉 Merged PR [#29708](https://github.com/azerothcore/azerothcore-wotlk/pull/29708) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-8. 🎉 Merged PR [#29705](https://github.com/azerothcore/azerothcore-wotlk/pull/29705) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-9. 🎉 Merged PR [#9](https://github.com/azerothcore/mod-top-arena/pull/9) in [azerothcore/mod-top-arena](https://github.com/azerothcore/mod-top-arena)
-10. 🎉 Merged PR [#86](https://github.com/azerothcore/mod-zone-difficulty/pull/86) in [azerothcore/mod-zone-difficulty](https://github.com/azerothcore/mod-zone-difficulty)
+1. 🎉 Merged PR [#29700](https://github.com/azerothcore/azerothcore-wotlk/pull/29700) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+2. 🎉 Merged PR [#29696](https://github.com/azerothcore/azerothcore-wotlk/pull/29696) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+3. 🎉 Merged PR [#29699](https://github.com/azerothcore/azerothcore-wotlk/pull/29699) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+4. 🎉 Merged PR [#29721](https://github.com/azerothcore/azerothcore-wotlk/pull/29721) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+5. 🎉 Merged PR [#29722](https://github.com/azerothcore/azerothcore-wotlk/pull/29722) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+6. 🎉 Merged PR [#192](https://github.com/azerothcore/mod-cfbg/pull/192) in [azerothcore/mod-cfbg](https://github.com/azerothcore/mod-cfbg)
+7. 🎉 Merged PR [#87](https://github.com/azerothcore/mod-zone-difficulty/pull/87) in [azerothcore/mod-zone-difficulty](https://github.com/azerothcore/mod-zone-difficulty)
+8. 🎉 Merged PR [#250](https://github.com/azerothcore/mod-transmog/pull/250) in [azerothcore/mod-transmog](https://github.com/azerothcore/mod-transmog)
+9. 🎉 Merged PR [#66](https://github.com/azerothcore/mod-npc-talent-template/pull/66) in [azerothcore/mod-npc-talent-template](https://github.com/azerothcore/mod-npc-talent-template)
+10. 🎉 Merged PR [#206](https://github.com/azerothcore/mod-ptr-template/pull/206) in [azerothcore/mod-ptr-template](https://github.com/azerothcore/mod-ptr-template)
 <!--END_SECTION:activity-->
