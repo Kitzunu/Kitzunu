@@ -27,14 +27,14 @@ I focus on WoW Emulation at [AzerothCore](https://github.com/AzerothCore). Join 
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#86](https://github.com/azerothcore/mod-zone-difficulty/pull/86) in [azerothcore/mod-zone-difficulty](https://github.com/azerothcore/mod-zone-difficulty)
-2. 💪 Opened PR [#9](https://github.com/azerothcore/mod-top-arena/pull/9) in [azerothcore/mod-top-arena](https://github.com/azerothcore/mod-top-arena)
-3. 💪 Opened PR [#36](https://github.com/azerothcore/mod-reward-shop/pull/36) in [azerothcore/mod-reward-shop](https://github.com/azerothcore/mod-reward-shop)
-4. 💪 Opened PR [#71](https://github.com/azerothcore/mod-solocraft/pull/71) in [azerothcore/mod-solocraft](https://github.com/azerothcore/mod-solocraft)
-5. 💪 Opened PR [#33](https://github.com/azerothcore/mod-reward-played-time/pull/33) in [azerothcore/mod-reward-played-time](https://github.com/azerothcore/mod-reward-played-time)
-6. 💪 Opened PR [#4](https://github.com/azerothcore/mod-resurrection-scroll/pull/4) in [azerothcore/mod-resurrection-scroll](https://github.com/azerothcore/mod-resurrection-scroll)
-7. 💪 Opened PR [#38](https://github.com/azerothcore/mod-random-enchants/pull/38) in [azerothcore/mod-random-enchants](https://github.com/azerothcore/mod-random-enchants)
-8. 💪 Opened PR [#14](https://github.com/azerothcore/mod-quick-teleport/pull/14) in [azerothcore/mod-quick-teleport](https://github.com/azerothcore/mod-quick-teleport)
-9. 💪 Opened PR [#43](https://github.com/azerothcore/mod-premium/pull/43) in [azerothcore/mod-premium](https://github.com/azerothcore/mod-premium)
-10. 💪 Opened PR [#6](https://github.com/azerothcore/mod-pvpstats-announcer/pull/6) in [azerothcore/mod-pvpstats-announcer](https://github.com/azerothcore/mod-pvpstats-announcer)
+1. 🎉 Merged PR [#38](https://github.com/azerothcore/mod-world-chat/pull/38) in [azerothcore/mod-world-chat](https://github.com/azerothcore/mod-world-chat)
+2. 💪 Opened PR [#38](https://github.com/azerothcore/mod-world-chat/pull/38) in [azerothcore/mod-world-chat](https://github.com/azerothcore/mod-world-chat)
+3. 💪 Opened PR [#29713](https://github.com/azerothcore/azerothcore-wotlk/pull/29713) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+4. 🗣 Commented on [#29709](https://github.com/azerothcore/azerothcore-wotlk/pull/29709#issuecomment-8239178632) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+5. 💪 Opened PR [#29709](https://github.com/azerothcore/azerothcore-wotlk/pull/29709) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+6. 🗣 Commented on [#29708](https://github.com/azerothcore/azerothcore-wotlk/pull/29708#issuecomment-8238991236) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+7. 💪 Opened PR [#29708](https://github.com/azerothcore/azerothcore-wotlk/pull/29708) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+8. 🗣 Commented on [#29707](https://github.com/azerothcore/azerothcore-wotlk/pull/29707#issuecomment-8238963052) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+9. 💪 Opened PR [#29707](https://github.com/azerothcore/azerothcore-wotlk/pull/29707) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+10. 🗣 Commented on [#29706](https://github.com/azerothcore/azerothcore-wotlk/pull/29706#issuecomment-8238914084) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
 <!--END_SECTION:activity-->
