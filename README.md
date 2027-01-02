@@ -27,14 +27,14 @@ I focus on WoW Emulation at [AzerothCore](https://github.com/AzerothCore). Join 
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#18](https://github.com/Kitzunu/azerothcore-wotlk/pull/18) in [Kitzunu/azerothcore-wotlk](https://github.com/Kitzunu/azerothcore-wotlk)
-2. ❌ Closed PR [#17](https://github.com/Kitzunu/azerothcore-wotlk/pull/17) in [Kitzunu/azerothcore-wotlk](https://github.com/Kitzunu/azerothcore-wotlk)
-3. ❌ Closed PR [#19](https://github.com/Kitzunu/azerothcore-wotlk/pull/19) in [Kitzunu/azerothcore-wotlk](https://github.com/Kitzunu/azerothcore-wotlk)
-4. 🗣 Commented on [#29830](https://github.com/azerothcore/azerothcore-wotlk/pull/29830#issuecomment-8300278407) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-5. 💪 Opened PR [#29830](https://github.com/azerothcore/azerothcore-wotlk/pull/29830) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-6. 🗣 Commented on [#29828](https://github.com/azerothcore/azerothcore-wotlk/pull/29828#issuecomment-8300242374) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-7. 🗣 Commented on [#29827](https://github.com/azerothcore/azerothcore-wotlk/pull/29827#issuecomment-8300242090) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-8. 💪 Opened PR [#29828](https://github.com/azerothcore/azerothcore-wotlk/pull/29828) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-9. 💪 Opened PR [#29827](https://github.com/azerothcore/azerothcore-wotlk/pull/29827) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
-10. 🗣 Commented on [#10741](https://github.com/azerothcore/azerothcore-wotlk/issues/10741#issuecomment-8300239476) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+1. 🗣 Commented on [#29895](https://github.com/azerothcore/azerothcore-wotlk/pull/29895#issuecomment-8310109086) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+2. 💪 Opened PR [#29895](https://github.com/azerothcore/azerothcore-wotlk/pull/29895) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+3. 🗣 Commented on [#7786](https://github.com/azerothcore/azerothcore-wotlk/issues/7786#issuecomment-8309652182) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+4. 🎉 Merged PR [#23](https://github.com/Gozzim/mod-npc-spectator/pull/23) in [Gozzim/mod-npc-spectator](https://github.com/Gozzim/mod-npc-spectator)
+5. 🗣 Commented on [#7787](https://github.com/azerothcore/azerothcore-wotlk/issues/7787#issuecomment-8309184292) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+6. 🔒 Closed issue [#1316](https://github.com/azerothcore/wiki/issues/1316) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
+7. 🎉 Merged PR [#1317](https://github.com/azerothcore/wiki/pull/1317) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
+8. 💪 Opened PR [#1317](https://github.com/azerothcore/wiki/pull/1317) in [azerothcore/wiki](https://github.com/azerothcore/wiki)
+9. 🗣 Commented on [#29886](https://github.com/azerothcore/azerothcore-wotlk/pull/29886#issuecomment-8309121827) in [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk)
+10. 🎉 Merged PR [#10](https://github.com/azerothcore/mod-premium-lib/pull/10) in [azerothcore/mod-premium-lib](https://github.com/azerothcore/mod-premium-lib)
 <!--END_SECTION:activity-->
